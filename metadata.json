@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of GPON NetOps Hub",
+  "description": "A comprehensive network operation dashboard for GPON management, featuring CMD-style configuration, fallout tracking, and real-time data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
